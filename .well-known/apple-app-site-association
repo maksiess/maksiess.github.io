@@ -1,0 +1,19 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["RB89JYKC4D.com.beatycut.BeatyCut"],
+        "components": [
+          {
+            "/": "/share-import",
+            "comment": "BeatyCut share extension handoff — exact match"
+          },
+          {
+            "/": "/share-import/*",
+            "comment": "BeatyCut share extension handoff — any subpath"
+          }
+        ]
+      }
+    ]
+  }
+}
